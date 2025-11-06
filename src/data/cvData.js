@@ -8,7 +8,7 @@ const getImagePath = (imageName) => {
 
 export const personalInfo = {
   name: "Clara Contreras Nevares",                   
-  title: "Ingeniera de ciberseguridad",             
+  title: "Security Engineer / Researcher en OT & Threat Detection con ML, con experiencia en TI, OT, TI y docencia.",             
   email: "ccontrerassn@gmail.com",                  
   phone: "(+34) 685 370 320",                        
   location: "Madrid, España",                       
@@ -17,7 +17,7 @@ export const personalInfo = {
   website: "https://mypublicinbox.com/Skayara",
   photo: getImagePath('Foto4.jpeg'),
   avatar: getImagePath('Foto4.jpeg'),
-  summary: `Soy una persona inquieta, siempre en busca de crecimiento y aprendizaje. A lo largo de mi formación, he demostrado iniciativa y participación en actividades técnicas y de gestión. Me gusta investigar tecnologías y temas por mi cuenta, y suelo formar equipos para desarrollar proyectos personales de manera eficiente.`  // texto bajo \switchcolumn
+  summary: `Security Engineer especializada en OT/ICS, Threat Detection & ML, con experiencia real en I+D, ciberinteligencia y docencia universitaria. 3 años de experiencia profesional en ciberseguridad en industria (TI y OT) y más de 5 años en investigación, docencia universitaria y comunidad técnica.`  // texto bajo \switchcolumn
 };
 
 export const timelineData = [
