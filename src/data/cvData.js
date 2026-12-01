@@ -8,7 +8,7 @@ const getImagePath = (imageName) => {
 
 export const personalInfo = {
   name: "Clara Contreras Nevares",                   
-  title: "Ingeniera de ciberseguridad ferroviaria y profesora universitaria",
+  title: "Ingeniera de ciberseguridad ferroviaria y OT",
   email: "ccontrerassn@gmail.com",                  
   phone: "(+34) 685 370 320",                        
   location: "Madrid, España",                       
@@ -17,7 +17,7 @@ export const personalInfo = {
   website: "https://mypublicinbox.com/Skayara",
   photo: getImagePath('Foto4.jpeg'),
   avatar: getImagePath('Foto4.jpeg'),
-  summary: `Ingeniera de ciberseguridad en I+D de Siemens Mobility y profesora asociada en la Universidad Rey Juan Carlos. Su trabajo abarca la definición de requisitos ferroviarios, la validación de controles de seguridad y el diseño de laboratorios docentes. Cuenta con experiencia en seguridad industrial (OT/ICS), ciberinteligencia y detección de amenazas, además de dirigir TFG, organizar congresos y coordinar proyectos de participación juvenil.`
+  summary: `Seguridad de sistemas ferroviarios e industriales, desde la definición de requisitos hasta la validación de controles. Docencia universitaria e investigación en detección de amenazas.`
 };
 
 export const timelineData = [
