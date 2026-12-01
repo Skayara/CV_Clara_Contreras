@@ -73,7 +73,7 @@ const Skills = () => {
             Habilidades & Conocimientos
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Un vistazo detallado a mis competencias técnicas y áreas de especialización en ciberseguridad
+            Competencias técnicas y áreas de especialización en ciberseguridad
           </p>
         </motion.div>
 

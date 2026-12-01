@@ -149,10 +149,10 @@ const Timeline = () => {
           viewport={{ once: true }}
         >
           <h2 className="text-4xl lg:text-5xl font-bold bg-gradient-to-r from-gray-900 to-blue-800 bg-clip-text text-transparent mb-6">
-            Mi Trayectoria
+            Trayectoria
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Un viaje a través de mis experiencias profesionales, proyectos y logros más significativos
+            Experiencia profesional, docencia, proyectos y congresos
           </p>
         </motion.div>
 

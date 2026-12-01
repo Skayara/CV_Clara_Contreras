@@ -30,10 +30,10 @@ const Studies = () => {
           viewport={{ once: true }}
         >
           <h2 className="text-4xl lg:text-5xl font-bold bg-gradient-to-r from-gray-900 to-blue-800 bg-clip-text text-transparent mb-6">
-            Mi Formación Académica
+            Formación académica
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Un recorrido por mis logros educativos y mi desarrollo académico
+            Estudios y formación especializada
           </p>
         </motion.div>
 

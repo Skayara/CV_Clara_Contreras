@@ -8,7 +8,7 @@ const Header = ({ activeSection, onSectionChange }) => {
 
   const navItems = [
     { id: 'inicio', label: 'Inicio' },
-    { id: 'timeline', label: 'Mi Trayectoria' },
+    { id: 'timeline', label: 'Trayectoria' },
     { id: 'habilidades', label: 'Habilidades' },
     { id: 'contacto', label: 'Contacto' }
   ];
