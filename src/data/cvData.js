@@ -287,14 +287,15 @@ Investigación enfocada en el modelado predictivo de amenazas y el análisis de 
   {
     id: 10,
     year: 2024,
-    title: "Máster Formación del Profesorado",
+    period: "2024–2027 (previsto)",
+    title: "Máster Universitario en Formación del Profesorado · Informática y Tecnología",
     company: "URJC",
     type: "estudios",
-    description: `## Especialización en Tecnología e Informática
+    description: `## Especialidad en Informática y Tecnología
 
-Máster en curso.
+En curso desde 2024, con finalización prevista en 2027.
 
-Máster oficial en formación del profesorado para la enseñanza de informática y tecnología en secundaria, bachillerato y formación profesional, aplicable también a docencia universitaria.
+Máster oficial en formación del profesorado para la enseñanza de informática y tecnología en secundaria, bachillerato y formación profesional.
 
 ### Competencias Desarrolladas
 - Gamificación, Aprendizaje Basado en Proyectos (ABP) y flipped classroom
@@ -303,8 +304,7 @@ Máster oficial en formación del profesorado para la enseñanza de informática
 - Elaboración de planes de clase, actividades y rúbricas`,
     achievements: [
       "Prácticas docentes en aula aplicando metodologías activas",
-      "Diseño de unidades didácticas y material educativo propio",
-      "Habilitación oficial para docencia en secundaria y bachillerato en curso"
+      "Diseño de unidades didácticas y material educativo propio"
     ],
     tags: ["Pedagogía", "Innovación Educativa", "TIC", "En curso"]
   },
@@ -775,23 +775,36 @@ Evento organizado íntegramente por estudiantes del Grado en Ingeniería de la C
   {
     id: 33,
     year: 2024,
-    title: "X‑Ops Conference 2024 – Madrid",
-    company: "X‑Ops Conference",
+    period: "22 y 23 nov. 2024",
+    title: "X-Ops Conference 2024 – Madrid",
+    company: "X-Ops Conference",
     type: "congreso",
-    description: `## Staff Técnico y Organización – X‑Ops Conference 2024
+    description: `## Organizadora principal – X-Ops Conference 2024
 
-  Conferencia celebrada del **22 al 23 de noviembre de 2024** en la ETSISI‑UPM, Madrid. Evento especializado en DevOps, DevSecOps, MLOps, AIOps y transformación digital en infraestructuras TI.
+  Organizadora principal de la conferencia celebrada del **22 al 23 de noviembre de 2024** en la ETSISI‑UPM, Madrid. Evento especializado en DevOps, DevSecOps, MLOps, AIOps y transformación digital en infraestructuras TI.
 
   ### Actividades Principales
   - Coordinación técnica y logística del staff durante conferencias, talleres y sesiones de networking.
   - Soporte en la infraestructura técnica y ejecución de presentaciones relacionadas con seguridad y operaciones.
   - Colaboración con ponentes y equipo organizador en materia técnica y operativa.`,
     achievements: [
-      "Participación en el staff técnico y organizativo de la X‑Ops Conference 2024 en Madrid",
+      "Organizadora principal de la X-Ops Conference 2024 en Madrid",
       "Apoyo en operaciones técnicas y coordinación durante sesiones sobre DevSecOps y MLOps",
       "Colaboración con ponentes y coordinación logística en evento multidisciplinar"
     ],
-    tags: ["Congreso", "X‑Ops Conference", "DevSecOps", "MLOps", "Staff Técnico", "Organización", "Finalizado"]
+    tags: ["Congreso", "X-Ops Conference", "DevSecOps", "MLOps", "Organizadora principal", "Organización", "Finalizado"]
+  },
+  {
+    id: 84,
+    year: 2025,
+    period: "21 y 22 nov. 2025",
+    title: "X-Ops Conference 2025 – Madrid",
+    company: "X-Ops Conference · URJC, Campus de Móstoles",
+    type: "congreso",
+    description: `Organizadora principal de X-Ops Conference Madrid 2025, celebrada los días 21 y 22 de noviembre en el campus de Móstoles de la Universidad Rey Juan Carlos. El programa reunió charlas y talleres sobre DevOps, DevSecOps, ciberseguridad, plataforma e inteligencia artificial.
+
+[Ficha de la edición 2025](https://community.codemotion.com/xops-conference/meetups/x-ops-conference-madrid-2025)`,
+    tags: ["Congreso", "X-Ops Conference", "Organizadora principal", "DevSecOps", "Finalizado"]
   },
   {
     id: 34,
