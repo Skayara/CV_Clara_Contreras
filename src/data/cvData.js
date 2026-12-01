@@ -21,6 +21,38 @@ export const personalInfo = {
 };
 
 export const timelineData = [
+  {
+    id: 83,
+    year: 2026,
+    period: "5 y 6 dic. 2026",
+    title: "Bootcamp HardwareHackingES de Reus · Colaboradora",
+    company: "HardwareHackingES · FiraReus Events",
+    type: "congreso",
+    description: `Colaboración prevista en el equipo de apoyo del bootcamp de HardwareHackingES en Reus (Tarragona), los días 5 y 6 de diciembre de 2026.
+
+**Temario del evento**
+- Soldadura y desoldadura de componentes SMD y de inserción pasante.
+- Análisis y depuración de hardware mediante interfaces JTAG y SWD.
+- Arquitectura y análisis de firmware de microcontroladores RP2350 con RISC-V.
+- Seguridad móvil y análisis de la cadena de arranque de Android.
+
+[Programa oficial de HardwareHackingES](https://hardwarehacking.es/)`,
+    tags: ["Colaboración", "Hardware Security", "Firmware", "RISC-V", "Seguridad móvil"]
+  },
+  {
+    id: 82,
+    year: 2026,
+    period: "27 oct. 2026",
+    title: "OT bajo ataque: la superficie de ataque que IT no ve",
+    company: "HACK THE SYSTEM by Arcasiles Group · Celonis, Madrid",
+    type: "ponencia",
+    description: `Ponencia impartida el 27 de octubre de 2026 en HACK THE SYSTEM by Arcasiles Group, en Celonis (Madrid).
+
+Recorrido por las distintas capas de un sistema industrial, del hardware y el firmware a los PLC y el proceso físico. La charla distingue el compromiso de un equipo del control efectivo del proceso y explica por qué esa diferencia importa al proteger un entorno OT.
+
+[Programa del evento](https://luma.com/w9pmbcab)`,
+    tags: ["Ponencia", "Ciberseguridad industrial", "OT/ICS", "Arcasiles", "Finalizado"]
+  },
   // ...existing code...
 
   {
@@ -483,12 +515,13 @@ Programa intensivo de formación en técnicas ofensivas de ciberseguridad, pente
   {
     id: 20,
     year: 2024,
+    period: "abr. 2024 – dic. 2025",
     title: "Hands On Development – Erasmus+ KA2",
     company: "Consorcio KA220‑YOU",
     type: "colaboracion_europea",
     description: `## Hands On Development – Erasmus+ KA2
 
-Proyecto de colaboración europea iniciado en abril de 2024 con finalización prevista en noviembre de 2025. Bajo la modalidad **KA220‑YOU (Juventud)**, este proyecto tiene como objetivo empoderar a jóvenes y organizaciones juveniles mediante acciones de participación cívica y desarrollo sostenible alineado con los Objetivos de Desarrollo Sostenible (ODS) de la ONU.
+Proyecto de colaboración europea iniciado en abril de 2024 y finalizado en diciembre de 2025. Bajo la modalidad **KA220‑YOU (Juventud)**, el proyecto buscó apoyar a jóvenes y organizaciones juveniles mediante acciones de participación cívica y desarrollo sostenible alineado con los Objetivos de Desarrollo Sostenible (ODS) de la ONU.
 
 ### Objetivos principales
 - Fomentar el compromiso juvenil en acciones de desarrollo comunitario
@@ -507,7 +540,7 @@ Proyecto de colaboración europea iniciado en abril de 2024 con finalización pr
       "Implementación de talleres no formales en múltiples países europeos"
     ],
 
-    tags: ["Proyecto", "Erasmus+ KA2", "Juventud", "ODS", "Capacitación", "Innovación", "En curso"]
+    tags: ["Proyecto", "Erasmus+ KA2", "Juventud", "ODS", "Capacitación", "Innovación", "Finalizado"]
   },
   {
   id: 21,
@@ -843,19 +876,20 @@ Evento organizado íntegramente por estudiantes del Grado en Ingeniería de la C
   {
     id: 39,
     year: 2021,
+    period: "2021 – dic. 2025",
     title: "Colaboración con Junta Directiva – ANGER URJC",
     company: "Asociación General de Estudiantes y Representantes (ANGER)",
     type: "voluntariado",
-    description: `## Colaboración continua con ANGER URJC
+    description: `## Colaboración con ANGER URJC
 
-  Participación activa desde 2021 hasta la actualidad en la Junta Directiva de ANGER URJC, asociación oficial de estudiantes de la Universidad Rey Juan Carlos dedicada a representar, informar y fomentar la implicación estudiantil.`,
+  Etapa de colaboración de 2021 a diciembre de 2025 con la Junta Directiva de ANGER URJC, asociación oficial de estudiantes de la Universidad Rey Juan Carlos dedicada a representar, informar y fomentar la implicación estudiantil.`,
 
     achievements: [
       "Colaboración estable con la Junta Directiva de ANGER desde 2021",
       "Apoyo en la coordinación de actividades y representación estudiantil",
       "Participación en eventos universitarios, talleres y campañas internas"
     ],
-    tags: ["Voluntariado", "Representación Estudiantil", "URJC", "En curso"]
+    tags: ["Voluntariado", "Representación Estudiantil", "URJC", "Finalizado"]
   },
   {
     id: 40,
@@ -1210,6 +1244,159 @@ Realización de prácticas docentes en 2025 en Salesianos Atocha como profesora 
     tags: ["Docencia", "TFG", "Ciberseguridad", "URJC", "NIST", "Finalizado"]
   },
   {
+    id: 65,
+    year: 2026,
+    title: "Cotutorización TFG: Un paseo por la dark web: el ecosistema de los foros underground",
+    company: "URJC",
+    type: "docencia",
+    description: "Cotutorización de un Trabajo Fin de Grado en Ingeniería de la Ciberseguridad (curso 2025–2026). Estudio del funcionamiento de los foros clandestinos y de su relevancia para el análisis de ciberinteligencia.",
+    tags: ["Docencia", "TFG", "URJC", "Ciberinteligencia", "Dark web"]
+  },
+  {
+    id: 66,
+    year: 2026,
+    title: "Dirección TFG: Análisis de hardware y software en dispositivos IoT apoyado en herramientas de inteligencia artificial",
+    company: "URJC",
+    type: "docencia",
+    description: "Tutorización de un Trabajo Fin de Grado en Ingeniería de la Ciberseguridad (curso 2025–2026). Evaluación de seguridad de un dispositivo IoT que compara el análisis manual de firmware con el asistido por inteligencia artificial.",
+    tags: ["Docencia", "TFG", "URJC", "IoT", "Firmware", "IA"]
+  },
+  {
+    id: 67,
+    year: 2026,
+    title: "Dirección TFG: Rootkit userland multiplataforma (Windows + Linux)",
+    company: "URJC",
+    type: "docencia",
+    description: "Tutorización de un Trabajo Fin de Grado en Ingeniería de la Ciberseguridad (curso 2025–2026). Estudio comparativo de amenazas en espacio de usuario en Windows y Linux, con evaluación de su visibilidad para el análisis forense.",
+    tags: ["Docencia", "TFG", "URJC", "Windows", "Linux", "Forense"]
+  },
+  {
+    id: 68,
+    year: 2026,
+    title: "Dirección TFG: Plataforma para el análisis y respuesta del ciberriesgo empresarial",
+    company: "URJC",
+    type: "docencia",
+    description: "Tutorización de un Trabajo Fin de Grado en Ingeniería de la Ciberseguridad (curso 2025–2026). Diseño de una plataforma que evalúa la madurez de una organización y ayuda a priorizar sus riesgos y medidas de respuesta.",
+    tags: ["Docencia", "TFG", "URJC", "Gestión de riesgos", "IA"]
+  },
+  {
+    id: 69,
+    year: 2026,
+    title: "Dirección TFG: Plataforma de soporte a la decisión basada en LLMs para la realización de pruebas de pentesting",
+    company: "URJC",
+    type: "docencia",
+    description: "Tutorización de un Trabajo Fin de Grado en Ingeniería de la Ciberseguridad (curso 2025–2026). Estudio del uso de modelos de lenguaje como apoyo a la evaluación de seguridad en un entorno de laboratorio aislado.",
+    tags: ["Docencia", "TFG", "URJC", "IA", "Evaluación de seguridad"]
+  },
+  {
+    id: 70,
+    year: 2026,
+    title: "Dirección TFG: Framework abierto de desarrollo y gestión de LKMs en Linux para la emulación controlada de técnicas de rootkit",
+    company: "URJC",
+    type: "docencia",
+    description: "Tutorización de un Trabajo Fin de Grado en Ingeniería de la Ciberseguridad (curso 2025–2026). Diseño de un entorno reproducible para estudiar amenazas en el núcleo de Linux y facilitar la investigación defensiva.",
+    tags: ["Docencia", "TFG", "URJC", "Linux", "Análisis de malware"]
+  },
+  {
+    id: 71,
+    year: 2026,
+    title: "Dirección TFG: Herramienta de detección y creación de phishing con OSINT y LLMs",
+    company: "URJC",
+    type: "docencia",
+    description: "Tutorización de un Trabajo Fin de Grado en Ingeniería de la Ciberseguridad (curso 2025–2026). Diseño y evaluación de una herramienta de detección de phishing y de simulación para la concienciación en entornos controlados.",
+    tags: ["Docencia", "TFG", "URJC", "Phishing", "OSINT", "IA"]
+  },
+  {
+    id: 72,
+    year: 2026,
+    title: "Dirección TFG: Análisis de riesgos de secretos expuestos en la nube: adaptación de MAGERIT a un caso práctico",
+    company: "URJC",
+    type: "docencia",
+    description: "Tutorización de un Trabajo Fin de Grado en Ingeniería de la Ciberseguridad (curso 2025–2026). Aplicación de MAGERIT a la exposición accidental de credenciales, claves y otros secretos en entornos de nube.",
+    tags: ["Docencia", "TFG", "URJC", "MAGERIT", "Cloud", "Gestión de riesgos"]
+  },
+  {
+    id: 73,
+    year: 2026,
+    title: "Dirección TFG: Rootkit userland en Windows mediante inline-hooking de NTDLL",
+    company: "URJC",
+    type: "docencia",
+    description: "Tutorización de un Trabajo Fin de Grado en Ingeniería de la Ciberseguridad (curso 2025–2026). Estudio de amenazas en espacio de usuario de Windows orientado a comprender su impacto y las dificultades para detectarlas.",
+    tags: ["Docencia", "TFG", "URJC", "Windows", "Análisis de malware"]
+  },
+  {
+    id: 74,
+    year: 2026,
+    title: "Dirección TFG: Diseño e implementación de una aplicación móvil de concienciación en ingeniería social mediante gamificación",
+    company: "URJC",
+    type: "docencia",
+    description: "Tutorización de un Trabajo Fin de Grado en Ingeniería de la Ciberseguridad (curso 2025–2026). Diseño de una aplicación móvil con actividades gamificadas para aprender a reconocer y responder ante situaciones de ingeniería social.",
+    tags: ["Docencia", "TFG", "URJC", "Ingeniería social", "Gamificación"]
+  },
+  {
+    id: 75,
+    year: 2026,
+    title: "Cotutorización TFG: Infraestructura de monitorización de red y detección de amenazas en dispositivos móviles",
+    company: "URJC",
+    type: "docencia",
+    description: "Cotutorización de un Trabajo Fin de Grado en Ingeniería de la Ciberseguridad (curso 2025–2026). Diseño de una infraestructura defensiva que analiza telemetría de red de dispositivos móviles para detectar patrones anómalos.",
+    tags: ["Docencia", "TFG", "URJC", "Monitorización", "Detección", "Seguridad móvil"]
+  },
+  {
+    id: 76,
+    year: 2026,
+    title: "Dirección TFG: Reconstrucción de ficheros mediante la vulnerabilidad EtherLeak",
+    company: "URJC",
+    type: "docencia",
+    description: "Tutorización de un Trabajo Fin de Grado en Ingeniería de la Ciberseguridad (curso 2025–2026). Estudio en laboratorio del impacto de las fugas de memoria en redes y de su análisis desde una perspectiva forense.",
+    tags: ["Docencia", "TFG", "URJC", "Forense", "Redes"]
+  },
+  {
+    id: 77,
+    year: 2026,
+    title: "Dirección TFG: Diseño, implementación y validación de un laboratorio defensivo para una entidad de dinero electrónico simulada",
+    company: "URJC",
+    type: "docencia",
+    description: "Tutorización de un Trabajo Fin de Grado en Ingeniería de la Ciberseguridad (curso 2025–2026). Creación de un entorno simulado para validar controles defensivos y de monitorización de una entidad de dinero electrónico.",
+    tags: ["Docencia", "TFG", "URJC", "Blue Team", "Sector financiero"]
+  },
+  {
+    id: 78,
+    year: 2026,
+    title: "Dirección TFG: ThreatWatch: ciberinteligencia en tiempo real sobre fuentes desestructuradas",
+    company: "URJC",
+    type: "docencia",
+    description: "Tutorización de un Trabajo Fin de Grado en Ingeniería de la Ciberseguridad (curso 2025–2026). Diseño de un sistema que organiza información de fuentes desestructuradas para su análisis en ciberinteligencia.",
+    tags: ["Docencia", "TFG", "URJC", "Ciberinteligencia", "OSINT"]
+  },
+  {
+    id: 79,
+    year: 2026,
+    title: "Dirección TFG: Herramienta para la correlación de fuentes abiertas para la evaluación de la exposición corporativa",
+    company: "URJC",
+    type: "docencia",
+    description: "Tutorización de un Trabajo Fin de Grado en Ingeniería de la Ciberseguridad (curso 2025–2026). Diseño y validación de una herramienta OSINT pasiva que correlaciona fuentes públicas para evaluar la exposición de una organización.",
+    tags: ["Docencia", "TFG", "URJC", "OSINT", "Exposición corporativa"]
+  },
+  {
+    id: 80,
+    year: 2026,
+    title: "Dirección TFG: Creación de un flujo automático, gratuito y enriquecido de ciberinteligencia utilizando open-source intelligence mediante el uso de agentes de inteligencia artificial en la plataforma n8n",
+    company: "URJC",
+    type: "docencia",
+    description: "Tutorización de un Trabajo Fin de Grado en Ingeniería de la Ciberseguridad (curso 2025–2026). Diseño de un flujo en n8n que recopila y enriquece información de fuentes abiertas para apoyar el análisis de amenazas.",
+    tags: ["Docencia", "TFG", "URJC", "Ciberinteligencia", "OSINT", "n8n"]
+  },
+  {
+    id: 81,
+    year: 2026,
+    title: "Dirección TFG: Análisis de seguridad en aplicaciones web universitarias: caso real de la plataforma de permutas de la ETSII - Universidad de Sevilla",
+    company: "URJC",
+    type: "docencia",
+    description: "Tutorización de un Trabajo Fin de Grado en Ingeniería del Software (curso 2025–2026). Evaluación de controles de seguridad de una aplicación universitaria y propuesta de un plan de mejora.",
+    tags: ["Docencia", "TFG", "URJC", "Seguridad web", "Ingeniería del Software"]
+  },
+  {
     id: 63,
     year: 2025,
     title: "Hardware Hacking",
@@ -1303,7 +1490,8 @@ export const languagesData = [
   { name: "R", level: 65 },
   { name: "JavaScript", level: 60 },
   { name: "Bash/Shell", level: 85 },
-  { name: "SQL", level: 80 }
+  { name: "SQL", level: 80 },
+  { name: "Ada", level: 40 }
 ];
 
 export const toolsData = [
@@ -1382,7 +1570,8 @@ export const toolsData = [
     category: "Compliance & Frameworks", 
     tools: [
       { name: "NIST Framework", level: 85 },
-      { name: "IEC 62443", level: 80 },
+      { name: "IEC 62443", level: 90 },
+      { name: "CRA (Cyber Resilience Act)", level: 90 },
       { name: "ISO 27001", level: 75 },
       { name: "GDPR", level: 90 },
       { name: "OWASP", level: 85 },

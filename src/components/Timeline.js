@@ -5,9 +5,14 @@ import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { timelineData } from '../data/cvData';
 
+const isTfg = item => item.type === 'tfg' ||
+  (item.tags || []).some(tag => tag.toLowerCase() === 'tfg');
+
 const Timeline = () => {
   const [expandedItem, setExpandedItem] = useState(null);
-  const [selectedTypes, setSelectedTypes] = useState(['all']);
+  const [selectedTypes, setSelectedTypes] = useState(() =>
+    new URLSearchParams(window.location.search).get('seccion') === 'tfg' ? ['tfg'] : ['all']
+  );
   const [currentPage, setCurrentPage] = useState(1);
 
   const typeConfig = {
@@ -94,6 +99,7 @@ const Timeline = () => {
           let tipoOk = true;
           if (tiposSeleccionados.length > 0) {
             tipoOk = tiposSeleccionados.some(type => {
+              if (type === 'tfg') return isTfg(item);
               if (type === 'docencia') {
                 return item.type === 'docencia' || (item.tags && item.tags.includes('Docencia'));
               }
@@ -178,6 +184,7 @@ const Timeline = () => {
                 key={type.key}
                 onClick={() => !type.disabled && handleFilterChange(type.key)}
                 disabled={type.disabled}
+                aria-pressed={selectedTypes.includes(type.key)}
                 className={`px-6 py-3 rounded-xl font-semibold transition-all duration-300 flex items-center gap-2 ${
                   selectedTypes.includes(type.key)
                     ? 'bg-blue-500 text-white shadow-lg'
@@ -222,23 +229,12 @@ const Timeline = () => {
 
             <AnimatePresence mode="popLayout">
               {filteredData.map((item, index) => {
-                const config = typeConfig[item.type] || { color: 'from-gray-400 to-gray-500', bg: 'bg-gray-50', text: 'text-gray-700', label: 'Desconocido' };
-                
-                // Configuración especial para items con tags específicas
-                if (selectedTypes.includes('docencia') && item.tags && item.tags.includes('Docencia')) {
-                  Object.assign(config, typeConfig.docencia);
-                }
-                if (selectedTypes.includes('ponencia') && item.tags && item.tags.includes('Ponencia')) {
-                  Object.assign(config, typeConfig.ponencia);
-                }
-                if (selectedTypes.includes('tfg') && item.tags && (
-                  item.tags.includes('TFG') ||
-                  item.tags.includes('tfg') ||
-                  item.tags.includes('Tfg')
-                )) {
-                  Object.assign(config, typeConfig.tfg);
-                }
-                
+                const displayType = selectedTypes.includes('tfg') && isTfg(item) ? 'tfg'
+                  : selectedTypes.includes('docencia') && item.tags?.includes('Docencia') ? 'docencia'
+                  : selectedTypes.includes('ponencia') && item.tags?.includes('Ponencia') ? 'ponencia'
+                  : item.type;
+                const config = typeConfig[displayType] || { color: 'from-gray-400 to-gray-500', bg: 'bg-gray-50', text: 'text-gray-700', label: 'Desconocido' };
+
                 const isExpanded = expandedItem === item.id;
 
                 // Determinar el estado del item para mostrar el indicador visual
@@ -275,8 +271,8 @@ const Timeline = () => {
                       {/* Header */}
                       <div className={`${config.bg} p-6 border-b border-gray-100`}>
                         <div className="flex items-start justify-between">
-                          <div className="flex-1">
-                            <div className="flex items-center gap-3 mb-2">
+                          <div className="flex-1 min-w-0">
+                            <div className="flex flex-wrap items-center gap-3 mb-2">
                               <span className={`px-3 py-1 rounded-full text-xs font-semibold ${config.bg} ${config.text} border`}>
                                 {config.label}
                               </span>
@@ -295,10 +291,10 @@ const Timeline = () => {
                               )}
                               <div className="flex items-center gap-1 text-gray-500">
                                 <Calendar className="w-4 h-4" />
-                                <span className="text-sm font-medium">{item.year}</span>
+                                <span className="text-sm font-medium">{item.period || item.year}</span>
                               </div>
                             </div>
-                            <h3 className="text-xl font-bold text-gray-900 mb-1">{item.title}</h3>
+                            <h3 className="text-xl font-bold text-gray-900 mb-1 break-words">{item.title}</h3>
                             <div className="flex items-center gap-2 text-gray-600">
                               <MapPin className="w-4 h-4" />
                               <span className="font-medium">{item.company}</span>
@@ -307,6 +303,8 @@ const Timeline = () => {
                           
                           <motion.button
                             onClick={() => toggleExpanded(item.id)}
+                            aria-expanded={isExpanded}
+                            aria-label={isExpanded ? "Ocultar detalles" : "Ver detalles"}
                             className="p-2 rounded-lg hover:bg-white/50 transition-colors"
                             whileHover={{ scale: 1.1 }}
                             whileTap={{ scale: 0.9 }}
