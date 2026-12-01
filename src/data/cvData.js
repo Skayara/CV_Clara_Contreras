@@ -8,7 +8,7 @@ const getImagePath = (imageName) => {
 
 export const personalInfo = {
   name: "Clara Contreras Nevares",                   
-  title: "Security Engineer / Researcher en OT & Threat Detection con ML, con experiencia en TI, OT, TI y docencia.",             
+  title: "Ingeniera de ciberseguridad ferroviaria y profesora universitaria",
   email: "ccontrerassn@gmail.com",                  
   phone: "(+34) 685 370 320",                        
   location: "Madrid, España",                       
@@ -17,10 +17,50 @@ export const personalInfo = {
   website: "https://mypublicinbox.com/Skayara",
   photo: getImagePath('Foto4.jpeg'),
   avatar: getImagePath('Foto4.jpeg'),
-  summary: `Security Engineer especializada en OT/ICS, Threat Detection & ML, con experiencia real en I+D, ciberinteligencia y docencia universitaria. 3 años de experiencia profesional en ciberseguridad en industria (TI y OT) y más de 5 años en investigación, docencia universitaria y comunidad técnica.`  // texto bajo \switchcolumn
+  summary: `Trabajo en I+D de Siemens Mobility, donde traduzco requisitos de ciberseguridad ferroviaria en cambios de producto y pruebas de validación. Soy profesora asociada en la Universidad Rey Juan Carlos: diseño laboratorios y dirijo trabajos de fin de grado. Mi trayectoria combina seguridad industrial (OT/ICS), ciberinteligencia y detección de amenazas con la organización de congresos y la dirección de proyectos de participación juvenil.`
 };
 
 export const timelineData = [
+  {
+    id: 87,
+    year: 2026,
+    period: "dic. 2026",
+    title: "Romper AES · próxima ponencia",
+    company: "40.º Chaos Communication Congress (40C3) · Hamburgo",
+    type: "ponencia",
+    description: `Ponencia prevista sobre el análisis de la seguridad del estándar de cifrado AES. El congreso se celebra del 27 al 30 de diciembre de 2026 en Hamburgo. El horario de la sesión y el título definitivo están pendientes de publicación.
+
+[Información oficial del congreso](https://events.ccc.de/congress/2026/infos/)`,
+    tags: ["Ponencia", "Criptografía", "AES", "Próxima"]
+  },
+  {
+    id: 86,
+    year: 2026,
+    period: "2026–2027",
+    title: "CONNECTING · Dirección de proyecto",
+    company: "Asociación de Antiguos Alumnos y Alumnas Salesianos Atocha",
+    type: "proyecto",
+    description: `Dirijo CONNECTING, un proyecto de convivencia y participación juvenil en Madrid impulsado por la asociación de Salesianos Atocha, en colaboración con Red InterLavapiés. Promueve encuentros entre jóvenes con y sin origen migrante para compartir experiencias y fortalecer la participación en su comunidad.
+
+Cofinanciado por la Unión Europea a través del Cuerpo Europeo de Solidaridad.
+
+[Web de CONNECTING](https://www.antiguosalumnossalesianosatocha.com/connecting/)`,
+    tags: ["Dirección de proyectos", "Juventud", "Cuerpo Europeo de Solidaridad", "En curso"]
+  },
+  {
+    id: 85,
+    year: 2026,
+    period: "2–8 nov. 2026",
+    title: "Youth Wellness: Caring, Connecting, and Creating",
+    company: "Friends of Don Bosco Malta · Confederación Nacional Española de AA.AA. de Don Bosco",
+    type: "colaboracion_europea",
+    description: `Coordinadora principal de la Confederación Nacional Española de Antiguos Alumnos y Alumnas de Don Bosco, entidad socia española en la movilidad Erasmus+ Youth Wellness organizada por Friends of Don Bosco Malta.
+
+La movilidad reunió en Malta, del 2 al 8 de noviembre de 2026, a profesionales y personas voluntarias que trabajan con jóvenes para intercambiar prácticas de acompañamiento, inclusión y bienestar juvenil. Coordiné la participación de la entidad española.
+
+[Encuentro EuroBosco 2026 relacionado con la movilidad](https://friendsofdonbosco.com/eurobosco-2026-malta/)`,
+    tags: ["Coordinación de entidad socia", "Erasmus+", "Juventud", "Bienestar juvenil"]
+  },
   {
     id: 83,
     year: 2026,
@@ -83,25 +123,18 @@ Certificación internacional obtenida tras superar el curso y examen oficial de 
   {
     id: 1,
     year: 2024,
-    title: "Ingeniera de ciberseguridad",
+    title: "Ingeniera de ciberseguridad · I+D ferroviaria",
     company: "Siemens Mobility",
     type: "trabajo",
-description: `## Ingeniería de Ciberseguridad Ferroviaria
+    description: `## Ingeniería de ciberseguridad ferroviaria
 
-Participación en la creación del área de ciberseguridad de I+D para sistemas ferroviarios, garantizando el cumplimiento de estándares internacionales (IEC 62443, NIST, CRA, ISO) en productos y proyectos críticos.
+Trabajo en I+D de Siemens Mobility y colaboro con equipos de desarrollo e ingeniería de proyecto para incorporar la ciberseguridad a productos y sistemas ferroviarios.
 
-### Responsabilidades Principales
-- Evaluación y mitigación de vulnerabilidades en sistemas de señalización, control y estaciones ferroviarias.
-- Asesoría en la integración de medidas de ciberseguridad en nuevos desarrollos y obras ferroviarias.
-- Revisión y verificación de requisitos de ciberseguridad durante el ciclo de vida de productos y soluciones.
-- Desarrollo e impartición de formación interna, incluyendo un curso de 10 horas sobre Secure Coding para equipos de desarrollo.`,
-achievements: [
-  "Creación y puesta en marcha del área de ciberseguridad aplicada a I+D ferroviaria",
-  "Certificación de sistemas críticos bajo estándares internacionales (IEC 62443, NIST, ISO)",
-  "Diseño e impartición de un programa formativo interno en Secure Coding"
-],
-tags: ["Ciberseguridad", "SCADA", "Infraestructura Crítica", "Ferroviario", "IEC 62443", "NIST", "En curso"]
-
+- Analizo requisitos de ciberseguridad de licitaciones y proyectos, y los traduzco en cambios de producto y criterios de aceptación.
+- Defino pruebas adicionales y reviso evidencias de verificación y validación de los controles.
+- Colaboro en la revisión de controles para comunicaciones, identidades y certificados, y en la evaluación de vulnerabilidades en entornos ferroviarios.
+- Imparto formación interna en desarrollo seguro a equipos técnicos.`,
+    tags: ["Ciberseguridad", "OT/ICS", "I+D ferroviaria", "Verificación y validación", "IEC 62443", "CRA", "En curso"]
   },
   {
     id: 2,
