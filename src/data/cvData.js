@@ -1571,6 +1571,8 @@ export const toolsData = [
       { name: "Volatility", level: 75 },
       { name: "Autopsy", level: 80 },
       { name: "YARA", level: 85 },
+      { name: "Sysmon", level: 80 },
+      { name: "Sigma", level: 70 },
       { name: "Cuckoo Sandbox", level: 70 },
       { name: "OllyDbg", level: 60 },
       { name: "Binwalk", level: 75 }
@@ -1581,6 +1583,7 @@ export const toolsData = [
     tools: [
       { name: "Git", level: 80 },
       { name: "GitHub Actions", level: 85 },
+      { name: "n8n", level: 90 },
       { name: "Angular", level: 40 },
       { name: "React", level: 60 },
       { name: "FastAPI", level: 50 },
@@ -1595,6 +1598,8 @@ export const toolsData = [
       { name: "Docker", level: 80 },
       { name: "Kubernetes", level: 65 },
       { name: "AWS Security", level: 70 },
+      { name: "PKI y certificados X.509", level: 90 },
+      { name: "TLS / mTLS", level: 70 },
       { name: "Amazon S3", level: 60 },
       { name: "AWS Lambda", level: 65 },
       { name: "Amazon SQS", level: 50 },
@@ -1627,6 +1632,7 @@ export const toolsData = [
     tools: [
       { name: "NIST Framework", level: 85 },
       { name: "IEC 62443", level: 90 },
+      { name: "CLC/TS 50701", level: 70 },
       { name: "CRA (Cyber Resilience Act)", level: 90 },
       { name: "ISO 27001", level: 75 },
       { name: "GDPR", level: 90 },
@@ -1652,6 +1658,8 @@ export const toolsData = [
     category: "Hardware Hacking",
     tools: [
       { name: "Bus Pirate", level: 60 },
+      { name: "JTAG / SWD", level: 80 },
+      { name: "RISC-V", level: 80 },
       { name: "Logic Analyzer", level: 65 },
       { name: "EasyEDA", level: 60 },
       { name: "UART/SPI/I2C sniffers", level: 65 },
