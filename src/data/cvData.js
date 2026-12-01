@@ -1484,13 +1484,10 @@ Realización de prácticas docentes en 2025 en Salesianos Atocha como profesora 
 ];
 
 export const skillsDataBckp = [
-  { name: "JavaScript/TypeScript", percentage: 95, category: "Frontend" },
-  { name: "React/Next.js", percentage: 90, category: "Frontend" },
   { name: "Node.js", percentage: 85, category: "Backend" },
   { name: "Python", percentage: 80, category: "Backend" },
   { name: "AWS/Cloud", percentage: 75, category: "DevOps" },
   { name: "Docker/Kubernetes", percentage: 70, category: "DevOps" },
-  { name: "PostgreSQL/MongoDB", percentage: 85, category: "Database" },
   { name: "Machine Learning", percentage: 65, category: "AI/ML" },
   { name: "UI/UX Design", percentage: 70, category: "Design" },
   { name: "Agile/Scrum", percentage: 90, category: "Management" }
@@ -1530,6 +1527,7 @@ export const languagesData = [
   { name: "Java", level: 70 },
   { name: "R", level: 65 },
   { name: "JavaScript", level: 60 },
+  { name: "TypeScript", level: 40 },
   { name: "Bash/Shell", level: 85 },
   { name: "SQL", level: 80 },
   { name: "Ada", level: 40 }
@@ -1576,6 +1574,18 @@ export const toolsData = [
       { name: "Cuckoo Sandbox", level: 70 },
       { name: "OllyDbg", level: 60 },
       { name: "Binwalk", level: 75 }
+    ]
+  },
+  {
+    category: "Desarrollo y despliegue",
+    tools: [
+      { name: "Git", level: 80 },
+      { name: "GitHub Actions", level: 85 },
+      { name: "Angular", level: 40 },
+      { name: "React", level: 60 },
+      { name: "FastAPI", level: 50 },
+      { name: "Capacitor", level: 40 },
+      { name: "PostgreSQL", level: 80 }
     ]
   },
   // Infraestructura & Cloud Security
